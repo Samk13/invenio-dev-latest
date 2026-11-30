@@ -59,7 +59,7 @@ def user_actions():
             "_index": USERS_INDEX,
             "_id": str(record.id),
             "_source": source,
-            "_version": source["version_id"],
+            "_version": record.revision_id,
             "_version_type": "external_gte",
         }
 
@@ -73,7 +73,7 @@ def group_actions():
             "_index": GROUPS_INDEX,
             "_id": str(record.id),
             "_source": source,
-            "_version": source["version_id"],
+            "_version": record.revision_id,
             "_version_type": "external_gte",
         }
 
