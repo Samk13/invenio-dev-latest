@@ -12,10 +12,14 @@ dependencies = [
   "uwsgi-tools>=1.1.1",
   "lxml-html-clean>=0.1.1",
   "latest-build",
+  "invenio-accounts",
+  "invenio-users-resources",
 ]
 
 [tool.uv.sources]
 "latest-build" = { workspace = true }
+invenio-accounts = { path = "/Users/samaa2kth.se/Documents/CODE/INVENIO/invenio-accounts", editable = true }
+invenio-users-resources = { path = "/Users/samaa2kth.se/Documents/CODE/INVENIO/invenio-users-resources", editable = true }
 
 [tool.uv.workspace]
 members = ["site"]

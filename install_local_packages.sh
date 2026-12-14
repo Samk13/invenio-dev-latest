@@ -20,10 +20,10 @@ BASE_DIR="$HOME/Documents/CODE/INVENIO"
 
 # List of local packages to install
 PACKAGES=(
-  # invenio-accounts
+  invenio-accounts
   # invenio-administration
-  invenio-app-rdm
-  # invenio-users-resources
+  # invenio-app-rdm
+  invenio-users-resources
   # invenio-i18n
   # invenio-communities
   # invenio-rdm-records
